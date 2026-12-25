@@ -1,0 +1,10 @@
+{
+  "name": "aspark-draw",
+  "description": "Smart Mermaid AI Diagram Generator (draw.aspark.cc)",
+  "entry": "./esa-entry.js",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "assets": {
+    "directory": "./out"
+  }
+}
